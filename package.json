@@ -1,0 +1,34 @@
+{
+  "name": "kulitku-backend",
+  "version": "1.0.0",
+  "description": "Backend for the KULITKU application",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/krisnaasli, https://github.com/Electricstorm0"
+  },
+  "keywords": [
+    "REST",
+    "API",
+    "Node.js",
+    "Express.js",
+    "MySQL"
+  ],
+  "author": "Krisna DS, Burhanudin Malik",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql": "^2.18.1",
+    "md5": "^2.3.0",
+    "nanoid": "^3.3.6",
+    "googleapis": "^118.0.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
